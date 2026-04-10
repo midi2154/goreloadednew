@@ -13,7 +13,7 @@ func main() {
 	var result string
 	// result := Hex(string(data))
 	//result := Bin(string(data))
-	result = Cap(string(data))
+	result = nword(string(data))
 
 	os.WriteFile("output.txt", []byte(result), 0644)
 }
