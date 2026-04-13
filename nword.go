@@ -43,6 +43,7 @@ func Nword(s string) string {
 		// becomes "(up," and  "6)" since it splitedby white space
 		if word[i] == "(up," || word[i] == "(low," || word[i] == "(cap," && i+1 < len(word) {
 			//extract the n value by removing what comes after it. from "6)" to "6"
+			// since i is "(up," or "(low," or "(cap," to get to "6)" you add 1 which makes it i+1 and its = "6)"
 			word[i+1] = strings.TrimSuffix(word[i+1], ")")
 			//convert the n value into int because it is a number now but still a string
 			num, err := strconv.Atoi(word[i+1])
